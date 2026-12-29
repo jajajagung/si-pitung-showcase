@@ -1,12 +1,18 @@
 # Si Pitung
 
+A 2D action game inspired by Betawi folklore. Players step into the shoes of Si Pitung to fight criminals, defend the community and discover Betawi culture.
+
 [Play on itch.io](https://jagung-production.itch.io/si-pitung) · [Trailer](https://youtu.be/dYQZaItXdZg) · [Portfolio](https://afriza-jein.vercel.app/en/)
 
 [![Si Pitung gameplay](https://afriza-jein.vercel.app/media/fight.webp)](https://youtu.be/dYQZaItXdZg)
 
+## My contribution and use of AI
+
+I used AI throughout the development of Si Pitung, from planning concepts and designing mechanics to creating assets, designing interfaces, writing code, testing in Unity and publishing on itch.io. I guided the AI according to each game’s goals, reviewed the results and refined anything that felt off during playtesting.
+
 ## From input to impact
 
-I programmed the side-scrolling gameplay in Unity and C# for this action game inspired by a Betawi folk hero.
+In Unity, I used C# to connect movement, attack animations and hit detection.
 
 | System | Responsibility |
 | --- | --- |
